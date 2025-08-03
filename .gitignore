@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.mat
+*.mp4
+*.csv
+*.ipynb_checkpoints
+.env
